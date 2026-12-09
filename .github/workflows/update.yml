@@ -1,6 +1,9 @@
 name: Vernieuw aanbiedingen
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/update.yml', 'update.py']
   schedule:
     # 07:00 UTC op zondag en woensdag (08:00 wintertijd / 09:00 zomertijd NL)
     - cron: '0 7 * * 0,3'
